@@ -54,16 +54,19 @@
   function ejercicios(lista) {
     if (!lista || !lista.length) return null;
     return el("ol", { class: "ejercicios" },
-      lista.map((e, i) =>
-        el("li", { class: "ejercicio" },
+      lista.map((e, i) => {
+        // Dibujo animado (imagenes.js). Si no hay, no se muestra nada.
+        const dibujo = Figura.crear(e.imagen);
+        return el("li", { class: "ejercicio" + (dibujo ? " con-imagen" : "") },
+          dibujo && el("div", { class: "ejercicio-imagen" }, dibujo),
           el("div", { class: "ejercicio-cabeza" },
             el("span", { class: "ejercicio-num", "aria-hidden": "true" }, i + 1),
             el("h2", { class: "ejercicio-nombre" }, e.nombre),
             el("span", { class: "ejercicio-duracion" }, e.duracion)
           ),
           el("p", { class: "ejercicio-texto" }, e.explicacion)
-        )
-      )
+        );
+      })
     );
   }
 

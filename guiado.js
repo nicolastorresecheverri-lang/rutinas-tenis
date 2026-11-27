@@ -397,9 +397,13 @@ const Guiado = (function () {
       );
     }
 
+    // Dibujo animado entre la explicación y el temporizador (si el ejercicio tiene)
+    const dibujo = Figura.crear(ej.imagen);
+    const imagen = dibujo ? el("div", { class: "g-imagen" }, dibujo) : null;
+
     const centro = el("main", { class: "g-centro", "aria-live": "polite" },
       el("div", { class: "g-textos" }, etiqueta, nombre, texto),
-      medidor
+      el("div", { class: "g-medio" + (imagen ? " con-imagen" : "") }, imagen, medidor)
     );
 
     // Controles abajo

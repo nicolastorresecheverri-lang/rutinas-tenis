@@ -5,3 +5,6 @@
 Thumbs.db
 .DS_Store
 __pycache__/
+
+# Página de revisión de imágenes: solo para desarrollo, no se publica
+galeria.html

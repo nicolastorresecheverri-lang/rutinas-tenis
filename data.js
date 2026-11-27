@@ -11,6 +11,7 @@
 //   "series":   cuántas series tiene el ejercicio (si falta, es 1).
 //   "reps":     repeticiones por serie, en los pasos de tipo "reps".
 //   "porLado":  true si cada serie se hace una vez por cada lado.
+//   "imagen":   id del dibujo animado en imagenes.js (si falta, no se muestra imagen).
 
 const RUTINAS = {
   // Descanso entre series, en segundos. Cámbialo aquí.
@@ -29,17 +30,17 @@ const RUTINAS = {
         "Idea: estirar mientras te mueves. No hacer estiramientos largos quietos antes de jugar."
       ],
       ejercicios: [
-        { nombre: "Trote suave", tipo: "tiempo", segundos: 180, duracion: "3 min", explicacion: "Ritmo en el que puedes hablar. Sube un poco el pulso." },
-        { nombre: "Círculos de brazos", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "15 s hacia adelante y 15 s hacia atrás. Movimientos amplios y controlados." },
-        { nombre: "Rotaciones de tronco", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "Pies fijos, gira el tronco de lado a lado con los brazos sueltos." },
-        { nombre: "Balanceo de piernas", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "20 s por pierna, adelante y atrás. Apóyate en una reja o pared." },
-        { nombre: "Zancadas caminando con giro", tipo: "tiempo", segundos: 45, duracion: "45 s", explicacion: "Da un paso largo y gira el tronco hacia la pierna de adelante." },
-        { nombre: "Gusano (inchworm)", tipo: "tiempo", segundos: 45, duracion: "45 s", explicacion: "De pie, baja las manos al suelo, camina con ellas hasta la plancha y vuelve." },
-        { nombre: "Pasos laterales", tipo: "tiempo", segundos: 45, duracion: "45 s", explicacion: "Pasos cortos y rápidos de lado, en posición baja y atento." },
-        { nombre: "Sentadillas", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "Espalda recta, baja y sube a ritmo constante." },
-        { nombre: "Saltos cortos", tipo: "tiempo", segundos: 20, duracion: "20 s", explicacion: "Saltitos suaves sobre la punta de los pies." },
-        { nombre: "Arranques rápidos", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Sprints de 5 a 10 metros, unas 4 veces." },
-        { nombre: "Split steps", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "El pequeño salto justo antes de que el rival pegue." }
+        { nombre: "Trote suave", imagen: "trote-suave", tipo: "tiempo", segundos: 180, duracion: "3 min", explicacion: "Ritmo en el que puedes hablar. Sube un poco el pulso." },
+        { nombre: "Círculos de brazos", imagen: "circulos-brazos", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "15 s hacia adelante y 15 s hacia atrás. Movimientos amplios y controlados." },
+        { nombre: "Rotaciones de tronco", imagen: "rotaciones-tronco", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "Pies fijos, gira el tronco de lado a lado con los brazos sueltos." },
+        { nombre: "Balanceo de piernas", imagen: "balanceo-piernas", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "20 s por pierna, adelante y atrás. Apóyate en una reja o pared." },
+        { nombre: "Zancadas caminando con giro", imagen: "zancadas-giro", tipo: "tiempo", segundos: 45, duracion: "45 s", explicacion: "Da un paso largo y gira el tronco hacia la pierna de adelante." },
+        { nombre: "Gusano (inchworm)", imagen: "gusano", tipo: "tiempo", segundos: 45, duracion: "45 s", explicacion: "De pie, baja las manos al suelo, camina con ellas hasta la plancha y vuelve." },
+        { nombre: "Pasos laterales", imagen: "pasos-laterales", tipo: "tiempo", segundos: 45, duracion: "45 s", explicacion: "Pasos cortos y rápidos de lado, en posición baja y atento." },
+        { nombre: "Sentadillas", imagen: "sentadillas", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "Espalda recta, baja y sube a ritmo constante." },
+        { nombre: "Saltos cortos", imagen: "saltos-cortos", tipo: "tiempo", segundos: 20, duracion: "20 s", explicacion: "Saltitos suaves sobre la punta de los pies." },
+        { nombre: "Arranques rápidos", imagen: "arranques-rapidos", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Sprints de 5 a 10 metros, unas 4 veces." },
+        { nombre: "Split steps", imagen: "split-steps", tipo: "tiempo", segundos: 30, duracion: "30 s", explicacion: "El pequeño salto justo antes de que el rival pegue." }
       ],
       listas: [
         {
@@ -66,16 +67,16 @@ const RUTINAS = {
         "Nota honesta: estirar después de jugar es suave y opcional. Los estudios no demuestran que acelere la recuperación, pero ayuda a recuperar movilidad y a relajarse. Lo que sí está respaldado es seguir moviéndose suave y comer y beber pronto."
       ],
       ejercicios: [
-        { nombre: "Trote o caminata suave", tipo: "tiempo", segundos: 300, duracion: "5 min", explicacion: "Baja el pulso poco a poco, mejor en superficie blanda." },
-        { nombre: "Respiración profunda", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "Inhala por la nariz 4 segundos, exhala lento por la boca." },
-        { nombre: "Pantorrillas", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por pierna, empujando contra una pared." },
-        { nombre: "Cuádriceps", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por pierna, talón hacia el glúteo." },
-        { nombre: "Isquiotibiales", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por pierna, pierna estirada al frente, sin rebotes." },
-        { nombre: "Flexor de cadera", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por lado, en zancada con la rodilla de atrás en el suelo." },
-        { nombre: "Rodillas al pecho", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Acostado, abraza las rodillas para soltar la espalda baja." },
-        { nombre: "Pecho en pared o puerta", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Antebrazo apoyado y giras el cuerpo suavemente." },
-        { nombre: "Hombro con brazo cruzado", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "20 s por lado. Sin dolor, solo tensión suave." },
-        { nombre: "Antebrazo y muñeca", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Brazo estirado, palma hacia arriba y luego hacia abajo, tirando con la otra mano." }
+        { nombre: "Trote o caminata suave", imagen: "caminata-suave", tipo: "tiempo", segundos: 300, duracion: "5 min", explicacion: "Baja el pulso poco a poco, mejor en superficie blanda." },
+        { nombre: "Respiración profunda", imagen: "respiracion", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "Inhala por la nariz 4 segundos, exhala lento por la boca." },
+        { nombre: "Pantorrillas", imagen: "pantorrillas", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por pierna, empujando contra una pared." },
+        { nombre: "Cuádriceps", imagen: "cuadriceps", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por pierna, talón hacia el glúteo." },
+        { nombre: "Isquiotibiales", imagen: "isquiotibiales", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por pierna, pierna estirada al frente, sin rebotes." },
+        { nombre: "Flexor de cadera", imagen: "flexor-cadera", tipo: "tiempo", segundos: 60, duracion: "1 min", explicacion: "30 s por lado, en zancada con la rodilla de atrás en el suelo." },
+        { nombre: "Rodillas al pecho", imagen: "rodillas-pecho", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Acostado, abraza las rodillas para soltar la espalda baja." },
+        { nombre: "Pecho en pared o puerta", imagen: "pecho-pared", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Antebrazo apoyado y giras el cuerpo suavemente." },
+        { nombre: "Hombro con brazo cruzado", imagen: "hombro-cruzado", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "20 s por lado. Sin dolor, solo tensión suave." },
+        { nombre: "Antebrazo y muñeca", imagen: "antebrazo-muneca", tipo: "tiempo", segundos: 40, duracion: "40 s", explicacion: "Brazo estirado, palma hacia arriba y luego hacia abajo, tirando con la otra mano." }
       ],
       avisos: [
         "Reglas: nada de rebotes, no forzar, mantener cada posición entre 20 y 60 segundos."
@@ -103,11 +104,11 @@ const RUTINAS = {
         "Subir la carga poco a poco, durante unas 4 semanas."
       ],
       ejercicios: [
-        { nombre: "Rotación externa con banda", tipo: "reps", series: 3, reps: 15, duracion: "3 x 15", explicacion: "Codo pegado al costado, gira el antebrazo hacia afuera con control." },
-        { nombre: "Remo con banda", tipo: "reps", series: 3, reps: 15, duracion: "3 x 15", explicacion: "Tira la banda hacia ti juntando los omóplatos." },
-        { nombre: "Plancha", tipo: "tiempo", series: 3, segundos: 30, duracion: "3 x 30 s", explicacion: "Cuerpo recto de cabeza a talones." },
-        { nombre: "Plancha lateral", tipo: "tiempo", series: 2, segundos: 20, porLado: true, duracion: "2 x 20 s por lado", explicacion: "Cadera arriba, cuerpo en línea." },
-        { nombre: "Puente de glúteo", tipo: "reps", series: 3, reps: 12, duracion: "3 x 12", explicacion: "Acostado, sube la cadera apretando los glúteos." }
+        { nombre: "Rotación externa con banda", imagen: "rotacion-externa", tipo: "reps", series: 3, reps: 15, duracion: "3 x 15", explicacion: "Codo pegado al costado, gira el antebrazo hacia afuera con control." },
+        { nombre: "Remo con banda", imagen: "remo-banda", tipo: "reps", series: 3, reps: 15, duracion: "3 x 15", explicacion: "Tira la banda hacia ti juntando los omóplatos." },
+        { nombre: "Plancha", imagen: "plancha", tipo: "tiempo", series: 3, segundos: 30, duracion: "3 x 30 s", explicacion: "Cuerpo recto de cabeza a talones." },
+        { nombre: "Plancha lateral", imagen: "plancha-lateral", tipo: "tiempo", series: 2, segundos: 20, porLado: true, duracion: "2 x 20 s por lado", explicacion: "Cadera arriba, cuerpo en línea." },
+        { nombre: "Puente de glúteo", imagen: "puente-gluteo", tipo: "reps", series: 3, reps: 12, duracion: "3 x 12", explicacion: "Acostado, sube la cadera apretando los glúteos." }
       ]
     },
 

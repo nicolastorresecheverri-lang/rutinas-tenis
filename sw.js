@@ -4,7 +4,7 @@
 // sube el número de VERSION (rutinas-v1 → rutinas-v2...). Así el teléfono
 // detecta que hay algo nuevo y muestra el aviso "Hay una versión nueva".
 
-const VERSION = "rutinas-v1";
+const VERSION = "rutinas-v2";
 
 // Todos los archivos de la app, con rutas relativas (sirve también en una subcarpeta)
 const ARCHIVOS = [
@@ -12,6 +12,7 @@ const ARCHIVOS = [
   "index.html",
   "styles.css",
   "data.js",
+  "imagenes.js",
   "sonidos.js",
   "guiado.js",
   "pwa.js",
